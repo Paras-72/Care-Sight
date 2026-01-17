@@ -10,81 +10,68 @@ import { Footer } from "@/components/Footer";
 const sampleData: Record<string, Record<string, any[]>> = {
   "amravati": {
     "mri brain": [
-      {
-        id: 1,
-        name: "Diagnostic Center A",
-        location: "Camp Area, Amravati",
-        rating: 4.4,
-        reviews: 124,
-        priceRange: "₹3,500 – ₹4,800",
-        includes: "Report + CD",
-        machine: "1.5T",
-        verified: true,
-        updated: "within last 30 days",
-        recommended: true,
-      },
-      {
-        id: 2,
-        name: "Hospital B",
-        location: "Ravi Nagar, Amravati",
-        rating: 4.2,
-        reviews: 89,
-        priceRange: "₹8,000 – ₹12,000",
-        includes: "Consultation required",
-        machine: "3T",
-        verified: true,
-        updated: "within last 60 days",
-        recommended: false,
-      }
+      { id: 1, name: "Diagnostic Center A", location: "Camp Area, Amravati", rating: 4.4, reviews: 124, priceRange: "₹3,500 – ₹4,800", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: true },
+      { id: 2, name: "Hospital B", location: "Ravi Nagar, Amravati", rating: 4.2, reviews: 89, priceRange: "₹8,000 – ₹12,000", includes: "Consultation required", machine: "3T", verified: true, updated: "within last 60 days", recommended: false },
+      { id: 6, name: "City Scan & Labs", location: "Rajapeth, Amravati", rating: 4.1, reviews: 45, priceRange: "₹4,200 – ₹5,500", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 15 days", recommended: false },
+      { id: 7, name: "Apex Diagnostics", location: "Badnera Road", rating: 4.3, reviews: 67, priceRange: "₹3,800 – ₹5,000", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 10 days", recommended: false },
+      { id: 8, name: "Lifeline Hospital", location: "Morshi Road", rating: 4.0, reviews: 112, priceRange: "₹9,000 – ₹13,000", includes: "Consultation + Report", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: false },
+      { id: 9, name: "Precision Scans", location: "Irwin Square", rating: 4.5, reviews: 34, priceRange: "₹4,000 – ₹5,200", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 10, name: "Wellness Diagnostic", location: "Gadge Nagar", rating: 3.9, reviews: 28, priceRange: "₹3,600 – ₹4,500", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 20 days", recommended: false },
+      { id: 11, name: "Shree Diagnostics", location: "Navathe Plot", rating: 4.2, reviews: 52, priceRange: "₹4,100 – ₹5,300", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 45 days", recommended: false },
+      { id: 12, name: "Central Imaging", location: "Panchavati", rating: 4.4, reviews: 15, priceRange: "₹4,500 – ₹5,800", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 12 days", recommended: false },
+      { id: 13, name: "Modern Lab", location: "Dastur Nagar", rating: 4.0, reviews: 41, priceRange: "₹3,700 – ₹4,900", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: false }
     ],
     "ct scan": [
-      {
-        id: 3,
-        name: "Amravati Scans",
-        location: "Rajapeth",
-        rating: 4.3,
-        reviews: 56,
-        priceRange: "₹2,200 – ₹3,500",
-        includes: "Report included",
-        machine: "16 Slice",
-        verified: true,
-        updated: "within last 30 days",
-        recommended: true,
-      }
+      { id: 3, name: "Amravati Scans", location: "Rajapeth", rating: 4.3, reviews: 56, priceRange: "₹2,200 – ₹3,500", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 30 days", recommended: true },
+      { id: 14, name: "Ultra Care", location: "Camp Area", rating: 4.1, reviews: 33, priceRange: "₹2,500 – ₹3,800", includes: "Report + CD", machine: "32 Slice", verified: true, updated: "within last 15 days", recommended: false },
+      { id: 15, name: "Metro Imaging", location: "Badnera Road", rating: 4.2, reviews: 48, priceRange: "₹2,800 – ₹4,000", includes: "Report included", machine: "64 Slice", verified: true, updated: "within last 20 days", recommended: false },
+      { id: 16, name: "Sun Lab", location: "Gadge Nagar", rating: 4.0, reviews: 22, priceRange: "₹2,100 – ₹3,200", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 10 days", recommended: false },
+      { id: 17, name: "Health First", location: "Irwin Square", rating: 4.4, reviews: 71, priceRange: "₹2,600 – ₹3,900", includes: "Report + CD", machine: "32 Slice", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 18, name: "Deepak Scans", location: "Panchavati", rating: 3.8, reviews: 19, priceRange: "₹2,000 – ₹3,000", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 30 days", recommended: false },
+      { id: 19, name: "Amravati Medical", location: "Ravi Nagar", rating: 4.1, reviews: 55, priceRange: "₹3,000 – ₹4,500", includes: "Report + CD", machine: "32 Slice", verified: true, updated: "within last 40 days", recommended: false },
+      { id: 20, name: "Pioneer Diagnostics", location: "Sai Nagar", rating: 4.5, reviews: 12, priceRange: "₹2,900 – ₹4,200", includes: "Report included", machine: "64 Slice", verified: true, updated: "within last 8 days", recommended: false },
+      { id: 21, name: "Global Labs", location: "Walgaon Road", rating: 3.7, reviews: 9, priceRange: "₹2,300 – ₹3,400", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 25 days", recommended: false },
+      { id: 22, name: "Elite Diagnostics", location: "Kathora Road", rating: 4.2, reviews: 31, priceRange: "₹2,700 – ₹4,000", includes: "Report + CD", machine: "32 Slice", verified: true, updated: "within last 14 days", recommended: false }
     ]
   },
   "nagpur": {
     "mri brain": [
-      {
-        id: 4,
-        name: "Diagnostic Center X",
-        location: "Dharampeth, Nagpur",
-        rating: 4.5,
-        reviews: 210,
-        priceRange: "₹4,000 – ₹5,500",
-        includes: "Report + CD",
-        machine: "1.5T",
-        verified: true,
-        updated: "within last 30 days",
-        recommended: true,
-      }
+      { id: 4, name: "Diagnostic Center X", location: "Dharampeth, Nagpur", rating: 4.5, reviews: 210, priceRange: "₹4,000 – ₹5,500", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: true },
+      { id: 23, name: "Nagpur Imaging", location: "Sitabuldi", rating: 4.3, reviews: 156, priceRange: "₹4,500 – ₹6,000", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 10 days", recommended: false },
+      { id: 24, name: "Orange City Scans", location: "Ramdaspeth", rating: 4.6, reviews: 320, priceRange: "₹5,000 – ₹7,500", includes: "Report + CD", machine: "3T", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 25, name: "Vidarbha Diagnostics", location: "Laxmi Nagar", rating: 4.1, reviews: 88, priceRange: "₹4,200 – ₹5,800", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 20 days", recommended: false },
+      { id: 26, name: "Central Imaging Lab", location: "Civil Lines", rating: 4.4, reviews: 145, priceRange: "₹4,800 – ₹6,500", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 15 days", recommended: false },
+      { id: 27, name: "Suretech Hospital", location: "Dhantoli", rating: 4.0, reviews: 110, priceRange: "₹8,500 – ₹12,000", includes: "Consultation + Report", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: false },
+      { id: 28, name: "Nagpur Medical Scans", location: "Indora", rating: 3.9, reviews: 42, priceRange: "₹3,900 – ₹5,200", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 25 days", recommended: false },
+      { id: 29, name: "Care Scans", location: "Manish Nagar", rating: 4.2, reviews: 63, priceRange: "₹4,300 – ₹5,700", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 12 days", recommended: false },
+      { id: 30, name: "Pragati Diagnostics", location: "Wadi", rating: 4.1, reviews: 35, priceRange: "₹4,100 – ₹5,400", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 40 days", recommended: false },
+      { id: 31, name: "Nirmal Labs", location: "Sakkardara", rating: 4.3, reviews: 77, priceRange: "₹4,400 – ₹5,900", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 18 days", recommended: false }
     ]
   },
   "pune": {
     "ct scan": [
-      {
-        id: 5,
-        name: "Diagnostic Center Y",
-        location: "Kothrud, Pune",
-        rating: 4.3,
-        reviews: 180,
-        priceRange: "₹2,500 – ₹3,800",
-        includes: "Report included",
-        machine: "32 Slice",
-        verified: true,
-        updated: "within last 30 days",
-        recommended: true,
-      }
+      { id: 5, name: "Diagnostic Center Y", location: "Kothrud, Pune", rating: 4.3, reviews: 180, priceRange: "₹2,500 – ₹3,800", includes: "Report included", machine: "32 Slice", verified: true, updated: "within last 30 days", recommended: true },
+      { id: 32, name: "Pune Imaging Hub", location: "Baner", rating: 4.5, reviews: 245, priceRange: "₹2,800 – ₹4,200", includes: "Report + CD", machine: "64 Slice", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 33, name: "Sahyadri Labs", location: "Deccan", rating: 4.4, reviews: 412, priceRange: "₹3,200 – ₹4,800", includes: "Report included", machine: "128 Slice", verified: true, updated: "within last 10 days", recommended: false },
+      { id: 34, name: "Krsnaa Diagnostics", location: "Viman Nagar", rating: 4.1, reviews: 560, priceRange: "₹2,300 – ₹3,500", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 2 days", recommended: false },
+      { id: 35, name: "Medivision Pune", location: "Hinjewadi", rating: 4.2, reviews: 130, priceRange: "₹3,000 – ₹4,500", includes: "Report + CD", machine: "64 Slice", verified: true, updated: "within last 15 days", recommended: false },
+      { id: 36, name: "Ruby Hall Lab", location: "Camp, Pune", rating: 4.6, reviews: 680, priceRange: "₹4,500 – ₹6,500", includes: "Consultation + Report", machine: "256 Slice", verified: true, updated: "within last 3 days", recommended: false },
+      { id: 37, name: "Noble Hospital Lab", location: "Hadapsar", rating: 4.0, reviews: 220, priceRange: "₹3,500 – ₹5,000", includes: "Report included", machine: "64 Slice", verified: true, updated: "within last 20 days", recommended: false },
+      { id: 38, name: "Galaxy Care Scans", location: "Karve Road", rating: 4.3, reviews: 95, priceRange: "₹2,900 – ₹4,300", includes: "Report + CD", machine: "32 Slice", verified: true, updated: "within last 30 days", recommended: false },
+      { id: 39, name: "Primescan", location: "Aundh", rating: 4.4, reviews: 155, priceRange: "₹3,100 – ₹4,600", includes: "Report included", machine: "64 Slice", verified: true, updated: "within last 12 days", recommended: false },
+      { id: 40, name: "Unity Scans", location: "Pimpri", rating: 3.9, reviews: 110, priceRange: "₹2,400 – ₹3,700", includes: "Report included", machine: "16 Slice", verified: true, updated: "within last 25 days", recommended: false }
+    ],
+    "mri brain": [
+      { id: 41, name: "Pune MRI Center", location: "Kothrud", rating: 4.4, reviews: 180, priceRange: "₹5,500 – ₹7,500", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 10 days", recommended: true },
+      { id: 42, name: "Star Imaging", location: "Shivaji Nagar", rating: 4.5, reviews: 310, priceRange: "₹6,000 – ₹8,500", includes: "Report included", machine: "3T", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 43, name: "Deenanath Mangeshkar Lab", location: "Erandwane", rating: 4.6, reviews: 520, priceRange: "₹7,000 – ₹9,500", includes: "Consultation + Report", machine: "1.5T", verified: true, updated: "within last 3 days", recommended: false },
+      { id: 44, name: "Inamdar Hospital Scans", location: "Fatima Nagar", rating: 4.1, reviews: 95, priceRange: "₹6,500 – ₹8,000", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 20 days", recommended: false },
+      { id: 45, name: "Poona Diagnostic", location: "Camp", rating: 4.2, reviews: 145, priceRange: "₹5,800 – ₹7,200", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 15 days", recommended: false },
+      { id: 46, name: "Jehangir Hospital Lab", location: "RTO Pune", rating: 4.5, reviews: 280, priceRange: "₹8,000 – ₹11,000", includes: "Consultation + Report", machine: "3T", verified: true, updated: "within last 8 days", recommended: false },
+      { id: 47, name: "Sancheti Diagnostics", location: "Shivaji Nagar", rating: 4.3, reviews: 120, priceRange: "₹6,200 – ₹7,800", includes: "Report included", machine: "1.5T", verified: true, updated: "within last 30 days", recommended: false },
+      { id: 48, name: "Sahyadri MRI Hub", location: "Karve Road", rating: 4.4, reviews: 165, priceRange: "₹6,400 – ₹8,200", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 12 days", recommended: false },
+      { id: 49, name: "Jupiter Hospital Scans", location: "Baner", rating: 4.5, reviews: 210, priceRange: "₹7,500 – ₹10,000", includes: "Report included", machine: "3T", verified: true, updated: "within last 5 days", recommended: false },
+      { id: 50, name: "Lotus Diagnostics", location: "Pashan", rating: 4.0, reviews: 45, priceRange: "₹5,700 – ₹7,100", includes: "Report + CD", machine: "1.5T", verified: true, updated: "within last 25 days", recommended: false }
     ]
   }
 };
