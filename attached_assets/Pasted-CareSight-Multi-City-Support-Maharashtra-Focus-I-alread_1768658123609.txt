@@ -1,0 +1,118 @@
+CareSight – Multi-City Support (Maharashtra Focus)
+
+I already have a Search Results / Price Comparison page for CareSight.
+
+Update the page to support multiple Indian cities, with a special focus on Maharashtra, while keeping the existing UI, layout, and design unchanged.
+
+🧠 City Scope (IMPORTANT)
+Add the following cities to city selection / display:
+
+Amravati
+
+Nagpur
+
+Pune
+
+Mumbai
+
+Nashik
+
+Aurangabad
+
+Amravati must be clearly supported (this is critical).
+
+✅ REQUIRED CHANGES (ONLY THESE)
+1️⃣ City Selector (Contextual, Not Fancy)
+
+At the top of the Results Header, update location display to:
+
+📍 Amravati, Maharashtra
+
+Allow city selection dropdown with the cities listed above.
+
+⚠️ This can be static / mock UI, no backend needed.
+
+2️⃣ Localized Result Copy (Very Important)
+
+Update savings and copy to feel city-aware.
+
+Example:
+
+💡 Potential Savings in Amravati
+Patients in Amravati can save up to ₹4,000–₹7,000 for MRI scans by comparing prices across providers.
+
+This line makes judges feel:
+
+“This can actually work here.”
+
+3️⃣ Maharashtra-Specific Sample Data (Mock)
+
+Use realistic Tier-2 city pricing, not metro pricing.
+
+Example for Amravati – MRI Brain:
+
+Diagnostic Center A (Amravati)
+₹3,500 – ₹4,800
+Includes report + CD
+⭐ 4.4
+
+Hospital B (Amravati)
+₹8,000 – ₹12,000
+Consultation required
+⭐ 4.2
+
+Do NOT use Bangalore-level prices here — that kills credibility.
+
+4️⃣ Add a Subtle Line (Judges Love This)
+
+Add a small text line near the footer or filters:
+
+CareSight currently focuses on diagnostic tests and planned procedures in Maharashtra cities.
+
+This shows controlled rollout strategy.
+
+🎨 DESIGN RULES (DO NOT BREAK)
+
+No UI redesign
+
+No new sections
+
+Same colors, fonts, spacing
+
+Same medical-grade look
+
+Only content + city logic updates
+
+❌ DO NOT DO THESE
+
+Don’t add all-India claims
+
+Don’t say “pan-India”
+
+Don’t add maps
+
+Don’t add hospital names that are too famous unless you’re confident
+
+Don’t overcomplicate city logic
+
+🎯 WHY THIS HELPS YOU WIN
+
+When a judge from Maharashtra sees:
+
+“Amravati, Maharashtra – MRI Brain comparison”
+
+Their brain says:
+
+“This is not hypothetical. This could launch here.”
+
+That’s a huge subconscious advantage.
+
+✅ WHAT YOUR FINAL FLOW WILL LOOK LIKE
+
+Landing Page
+→ Search “MRI Brain”
+→ City: Amravati
+→ See local providers + savings
+→ Explain calmly
+
+That’s a killer demo.

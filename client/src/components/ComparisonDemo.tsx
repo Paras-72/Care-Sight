@@ -23,9 +23,9 @@ export function ComparisonDemo() {
                 </svg>
               </div>
               <div>
-                <h4 className="font-bold mb-1">Potential Savings Highlight</h4>
+                <h4 className="font-bold mb-1">Potential Savings in Amravati</h4>
                 <p className="text-sm text-teal-800/80">
-                  Patients save an average of <span className="font-bold">₹8,000</span> on MRI scans by comparing prices across verified providers in their city.
+                  Patients in Amravati can save up to <span className="font-bold">₹4,000–₹7,000</span> for MRI scans by comparing prices across providers.
                 </p>
               </div>
             </div>
@@ -42,7 +42,7 @@ export function ComparisonDemo() {
               <div className="bg-slate-900 text-white p-6 pb-8">
                 <div className="text-slate-400 text-xs font-medium uppercase tracking-wider mb-2">Procedure</div>
                 <h3 className="text-2xl font-bold">MRI Brain (Without Contrast)</h3>
-                <p className="text-slate-400 text-sm mt-1">Bangalore • 1.5T Machine</p>
+                <p className="text-slate-400 text-sm mt-1">📍 Amravati, Maharashtra • 1.5T Machine</p>
               </div>
               
               <div className="p-6 -mt-4 bg-white rounded-t-3xl space-y-4">
@@ -53,9 +53,9 @@ export function ComparisonDemo() {
                   </div>
                   <div className="flex justify-between items-start mb-2">
                     <div>
-                      <h4 className="font-bold text-slate-900">Diagnostic Center A</h4>
+                      <h4 className="font-bold text-slate-900">Diagnostic Center A (Amravati)</h4>
                       <p className="text-xs text-slate-500 mt-1 flex items-center gap-1">
-                        Indiranagar • 4.8 <span className="text-yellow-400">★</span> (124 reviews)
+                        Camp Area • 4.4 <span className="text-yellow-400">★</span> (124 reviews)
                       </p>
                     </div>
                   </div>
@@ -64,7 +64,7 @@ export function ComparisonDemo() {
                       Includes Report + CD
                     </div>
                     <div className="text-right">
-                      <div className="text-2xl font-bold text-primary">₹4,500 – ₹5,200</div>
+                      <div className="text-2xl font-bold text-primary">₹3,500 – ₹4,800</div>
                     </div>
                   </div>
                 </div>
@@ -73,9 +73,9 @@ export function ComparisonDemo() {
                 <div className="rounded-xl border border-slate-100 bg-white p-5 hover:border-slate-200 transition-colors">
                   <div className="flex justify-between items-start mb-2">
                     <div>
-                      <h4 className="font-bold text-slate-900">Hospital B</h4>
+                      <h4 className="font-bold text-slate-900">Hospital B (Amravati)</h4>
                       <p className="text-xs text-slate-500 mt-1 flex items-center gap-1">
-                        Whitefield • 4.5 <span className="text-yellow-400">★</span> (89 reviews)
+                        Ravi Nagar • 4.2 <span className="text-yellow-400">★</span> (89 reviews)
                       </p>
                     </div>
                   </div>
@@ -87,7 +87,7 @@ export function ComparisonDemo() {
                       </Tooltip>
                     </div>
                     <div className="text-right">
-                      <div className="text-2xl font-bold text-slate-700">₹12,000 – ₹14,000</div>
+                      <div className="text-2xl font-bold text-slate-700">₹8,000 – ₹12,000</div>
                     </div>
                   </div>
                 </div>

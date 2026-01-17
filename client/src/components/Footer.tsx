@@ -40,7 +40,7 @@ export function Footer() {
             <p>&copy; {new Date().getFullYear()} CareSight. All rights reserved.</p>
             <div className="flex flex-col gap-1">
               <p className="text-xs text-slate-600 italic">
-                Currently available for diagnostic tests and planned procedures in select cities.
+                CareSight currently focuses on diagnostic tests and planned procedures in Maharashtra cities.
               </p>
               <p className="text-[10px] text-slate-700 font-medium">
                 Prices verified within the last 30 days.

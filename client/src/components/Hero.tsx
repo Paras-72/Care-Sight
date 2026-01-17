@@ -70,9 +70,12 @@ export function Hero() {
                     </div>
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="bangalore">Bangalore</SelectItem>
+                    <SelectItem value="amravati">Amravati</SelectItem>
+                    <SelectItem value="nagpur">Nagpur</SelectItem>
+                    <SelectItem value="pune">Pune</SelectItem>
                     <SelectItem value="mumbai">Mumbai</SelectItem>
-                    <SelectItem value="delhi">Delhi</SelectItem>
+                    <SelectItem value="nashik">Nashik</SelectItem>
+                    <SelectItem value="aurangabad">Aurangabad</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
