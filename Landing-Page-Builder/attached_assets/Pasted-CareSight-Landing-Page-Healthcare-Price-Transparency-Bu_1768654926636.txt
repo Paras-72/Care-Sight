@@ -1,0 +1,170 @@
+CareSight – Landing Page (Healthcare Price Transparency)
+
+Build a professional healthcare landing page for a product called CareSight, inspired by modern medical website layouts (similar to clean “Medicare-style” themes).
+
+The landing page should feel trustworthy, clinical, calm, and premium, suitable for a healthcare product shown to judges in a business plan competition.
+
+🧠 Brand & Product Details (Must Use Exactly)
+
+Business Name: CareSight
+
+Tagline: “Know the cost before the care.”
+
+What it does:
+CareSight helps patients compare verified healthcare prices (diagnostic tests and planned procedures) across hospitals and diagnostic centers before treatment.
+
+Target audience:
+Urban Indian patients, families, working professionals.
+
+🎨 Design Requirements
+
+Clean medical aesthetic
+
+White background with soft teal / blue accents
+
+Large readable typography
+
+No flashy gradients
+
+No dark mode
+
+No animations required
+
+Responsive for desktop and mobile
+
+🧩 Landing Page Sections (LANDING PAGE ONLY)
+1️⃣ Hero Section
+
+Create a large hero section at the top with:
+
+Small brand label: CareSight
+
+Main headline (large, bold):
+“Healthcare prices shouldn’t be a surprise.”
+
+Subheadline:
+Compare verified medical costs across hospitals and diagnostic centers before you choose.
+
+Supporting stat (smaller text):
+The same medical test can cost up to 5× more within the same city.
+
+Primary CTA button:
+Search Medical Costs
+
+Secondary CTA (subtle):
+How CareSight Works
+
+Layout should be clean and professional, similar to hospital websites.
+
+2️⃣ Search Preview Section (UI Only)
+
+Add a non-functional search section that looks realistic:
+
+Input field placeholder:
+Search medical test or procedure (e.g. MRI Brain)
+
+City dropdown:
+Bangalore
+
+Button:
+Compare Prices
+
+This is for visual demo only.
+
+3️⃣ Trust & Credibility Section
+
+Create 4 clean cards with icons:
+
+Verified Prices
+Based on real hospital bills
+
+Transparent Price Ranges
+No misleading quotes
+
+No Booking Bias
+We don’t promote hospitals for commissions
+
+Patient-First Design
+Built to reduce cost anxiety
+
+4️⃣ Example Price Comparison Section
+
+Show a static example comparison:
+
+Procedure: MRI Brain (Without Contrast)
+
+Diagnostic Center A
+₹4,500 – ₹5,200
+Includes report + CD
+
+Hospital B
+₹12,000 – ₹14,000
+Includes consultation
+
+Highlight this line clearly:
+
+You could save up to ₹8,000 by choosing transparent providers.
+
+Use subtle highlight color (teal/blue).
+
+5️⃣ How It Works Section
+
+Show 3 simple steps:
+
+Search a test or procedure
+
+Compare verified prices
+
+Choose confidently
+
+Minimal text, clean icons.
+
+6️⃣ Footer
+
+Add a simple footer with:
+
+Disclaimer:
+Prices shown are indicative and may vary based on medical condition and hospital policies.
+
+Links:
+About | How It Works | Contact
+
+No social links, no newsletter popups.
+
+⚙️ Technical Instructions (IMPORTANT)
+
+Use HTML, CSS, and basic JavaScript OR React (Replit-friendly)
+
+Keep all code in a single project
+
+No backend
+
+No authentication
+
+No APIs
+
+Clean, readable, commented code
+
+Focus on layout and clarity
+
+❗ Strict Rules
+
+Do NOT add AI buzzwords
+
+Do NOT add appointment booking
+
+Do NOT add payment or checkout
+
+Do NOT overdesign
+
+This is a demo landing page, not a full product
+
+🎯 Success Criteria
+
+When someone opens the page, within 10 seconds they should understand:
+
+What CareSight is
+
+Why it matters
+
+What action to take next
