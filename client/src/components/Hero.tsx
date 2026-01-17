@@ -79,9 +79,11 @@ export function Hero() {
                   </SelectContent>
                 </Select>
               </div>
-              <Button size="lg" className="h-12 px-8 bg-primary hover:bg-primary/90 text-white font-semibold rounded-xl">
-                Compare
-              </Button>
+              <Link href="/results" className="w-full sm:w-auto">
+                <Button size="lg" className="h-12 w-full px-8 bg-primary hover:bg-primary/90 text-white font-semibold rounded-xl">
+                  Compare
+                </Button>
+              </Link>
             </motion.div>
 
             <motion.div

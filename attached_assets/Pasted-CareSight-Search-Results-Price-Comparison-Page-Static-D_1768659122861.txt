@@ -1,0 +1,157 @@
+CareSight – Search Results / Price Comparison Page (Static Data)
+
+I already have a landing page for a healthcare price transparency product called CareSight.
+
+Build the Search Results / Price Comparison page that users see after clicking “Compare Prices” on the landing page.
+
+🧠 Product Context
+
+Product name: CareSight
+
+Tagline: Know the cost before the care.
+
+Purpose: Help patients compare healthcare prices before treatment
+
+Scope: Diagnostic tests and planned procedures only
+
+Demo city: Amravati, Maharashtra
+
+This is a prototype for a business plan competition
+
+🎯 Page Goal
+
+In under 10 seconds, the page should show:
+
+What procedure is being compared
+
+Price differences across providers
+
+Potential savings
+
+Trust and clarity
+
+🧩 PAGE STRUCTURE (FOLLOW EXACTLY)
+1️⃣ Results Header
+
+Display clearly:
+
+MRI Brain (Without Contrast)
+📍 Amravati, Maharashtra
+
+Subtext:
+
+Prices verified from recent hospital bills
+
+Badge:
+
+✅ Verified Medical Costs
+
+2️⃣ Savings Highlight
+
+Add a highlighted info box:
+
+💡 Potential Savings in Amravati
+Patients can save ₹4,000–₹7,000 by comparing MRI prices across providers.
+
+3️⃣ Filters (UI Only – Visual)
+
+Add a simple filter bar (non-functional):
+
+Price range slider
+
+Provider type (Hospital / Diagnostic Center)
+
+Toggle: Verified prices only
+
+4️⃣ Price Comparison Cards (STATIC SAMPLE DATA)
+
+Use realistic Tier-2 city pricing exactly like this:
+
+Diagnostic Center A – Amravati
+⭐ 4.4 (120 reviews)
+₹3,500 – ₹4,800
+Includes: Report + CD
+Machine: 1.5T
+✅ Verified Provider
+🕒 Updated within last 30 days
+🏷️ Recommended Value
+
+Hospital B – Amravati
+⭐ 4.2 (85 reviews)
+₹8,000 – ₹12,000
+Consultation required
+Machine: 3T
+✅ Verified Provider
+
+Hospital C – Amravati
+⭐ 4.0 (60 reviews)
+₹10,000 – ₹14,000
+Includes consultation + report
+🕒 Updated within last 30 days
+
+5️⃣ Education Section
+
+Add a small explanation:
+
+Why do prices vary for the same MRI?
+
+Machine quality (1.5T vs 3T)
+
+Consultation included or not
+
+Hospital infrastructure & brand
+
+Location-based overheads
+
+6️⃣ Disclaimer (MANDATORY)
+
+Prices shown are indicative, based on verified patient bills and provider listings. Final costs may vary based on medical condition and hospital policies.
+
+7️⃣ Soft CTA
+
+End with:
+
+Try another search
+
+Button:
+Search Again
+
+🎨 Design Rules
+
+Match landing page design
+
+White background
+
+Teal / blue accents
+
+Clean medical UI
+
+No animations
+
+Responsive
+
+⚙️ Technical Rules
+
+HTML/CSS/JS or React
+
+Static data only
+
+No backend
+
+No authentication
+
+Clean, commented code
+
+❌ DO NOT ADD
+
+Booking flows
+
+Payments
+
+AI features
+
+Insurance integrations
+
+Login/signup
+
+Extra pages
