@@ -1,0 +1,102 @@
+CareSight – Final Landing Page Polish (Judge-Focused)
+
+I already have a completed landing page for a healthcare product called CareSight.
+
+I want you to make small, precise improvements only, without changing the overall design, layout, color scheme, or structure.
+
+🧠 Product Context (Do NOT change)
+
+Product name: CareSight
+
+Tagline: “Know the cost before the care.”
+
+Purpose: Compare verified healthcare prices before treatment
+
+Audience: Indian patients, families, professionals
+
+✅ REQUIRED CHANGES (MAKE ONLY THESE)
+1️⃣ Navbar refinement
+
+Keep the Compare Prices button visually prominent
+
+Remove or avoid any Login / Signup elements if present
+
+Optionally add a small “BETA” label next to the CareSight logo (subtle, non-intrusive)
+
+⚠️ Do NOT add new menu items.
+
+2️⃣ Add scope clarity (VERY IMPORTANT)
+
+Add a small, subtle line of text near the hero section OR footer:
+
+Currently available for diagnostic tests and planned procedures in select cities.
+
+Style it lightly so it doesn’t dominate the page.
+
+3️⃣ Improve trust headline wording
+
+Update the section heading:
+
+From:
+
+Why patients trust CareSight
+
+To:
+
+Why patients trust CareSight
+
+(keep the heading the same, but update the supporting line below it to:)
+
+We’re building India’s most transparent healthcare price database, designed to put patients back in control.
+
+Do NOT change the cards or icons below.
+
+4️⃣ Add data freshness signal
+
+Add a small credibility line somewhere appropriate (near comparison example or footer):
+
+Prices verified within the last 30 days.
+
+This should be subtle, not highlighted.
+
+5️⃣ Simplify footer disclaimer
+
+Replace any long or complex disclaimer with:
+
+Prices are indicative, based on verified bills and provider listings. Final costs may vary based on medical condition and hospital policies.
+
+Do not add legal jargon.
+
+❌ STRICT RULES (DO NOT DO THESE)
+
+Do NOT redesign the page
+
+Do NOT change colors or fonts
+
+Do NOT add new sections
+
+Do NOT add backend logic
+
+Do NOT introduce AI buzzwords
+
+Do NOT add animations
+
+🎯 GOAL OF THESE CHANGES
+
+These edits should:
+
+Increase judge confidence
+
+Signal focus and realism
+
+Reduce unnecessary questions
+
+Make the product feel calm, credible, and execution-ready
+
+🧠 OUTPUT EXPECTATION
+
+Update existing code cleanly
+
+Comment changes briefly where relevant
+
+Keep everything minimal and professional

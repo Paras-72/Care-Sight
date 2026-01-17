@@ -38,9 +38,14 @@ export function Footer() {
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
           <div className="flex flex-col gap-2">
             <p>&copy; {new Date().getFullYear()} CareSight. All rights reserved.</p>
-            <p className="text-xs text-slate-600 italic">
-              Currently available for diagnostic tests and planned procedures in select cities.
-            </p>
+            <div className="flex flex-col gap-1">
+              <p className="text-xs text-slate-600 italic">
+                Currently available for diagnostic tests and planned procedures in select cities.
+              </p>
+              <p className="text-[10px] text-slate-700 font-medium">
+                Prices verified within the last 30 days.
+              </p>
+            </div>
           </div>
           <p className="max-w-xl text-center md:text-right">
             Disclaimer: Prices are indicative, based on verified bills and provider listings. Final costs may vary based on medical condition and hospital policies.

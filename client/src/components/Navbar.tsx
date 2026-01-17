@@ -7,12 +7,17 @@ export function Navbar() {
     <nav className="sticky top-0 z-50 w-full border-b border-border/40 bg-white/80 backdrop-blur supports-[backdrop-filter]:bg-white/60">
       <div className="container flex h-16 max-w-7xl items-center justify-between mx-auto px-4 md:px-8">
         <Link href="/" className="flex items-center gap-2 transition-opacity hover:opacity-90">
-          <div className="bg-primary/10 p-2 rounded-lg">
+          <div className="bg-primary/10 p-2 rounded-lg relative">
             <Activity className="h-6 w-6 text-primary" />
           </div>
-          <span className="font-display font-bold text-xl tracking-tight text-slate-900">
-            CareSight
-          </span>
+          <div className="flex flex-col">
+            <div className="flex items-center gap-1.5">
+              <span className="font-display font-bold text-xl tracking-tight text-slate-900">
+                CareSight
+              </span>
+              <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-500 tracking-wider">BETA</span>
+            </div>
+          </div>
         </Link>
         
         <div className="hidden md:flex items-center gap-8">
