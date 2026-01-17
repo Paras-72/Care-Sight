@@ -3,9 +3,20 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { motion } from "framer-motion";
-import { Link } from "wouter";
+import { Link, useLocation } from "wouter";
+import { useState } from "react";
 
 export function Hero() {
+  const [, setLocation] = useLocation();
+  const [city, setCity] = useState("amravati");
+  const [procedure, setProcedure] = useState("");
+
+  const handleCompare = () => {
+    const selectedCity = city || "amravati";
+    const selectedProcedure = procedure || "MRI Brain (Without Contrast)";
+    setLocation(`/results?city=${encodeURIComponent(selectedCity)}&procedure=${encodeURIComponent(selectedProcedure)}`);
+  };
+
   return (
     <section className="relative overflow-hidden pt-16 md:pt-24 pb-32 medical-gradient">
       <div className="container max-w-7xl mx-auto px-4 md:px-8 relative z-10">
@@ -60,10 +71,12 @@ export function Hero() {
                 <Input 
                   className="pl-10 h-12 border-transparent bg-slate-50 focus-visible:ring-0 focus-visible:bg-white transition-colors text-base" 
                   placeholder="Search test (e.g. MRI Brain)" 
+                  value={procedure}
+                  onChange={(e) => setProcedure(e.target.value)}
                 />
               </div>
               <div className="w-full sm:w-[180px]">
-                <Select defaultValue="bangalore">
+                <Select value={city} onValueChange={setCity}>
                   <SelectTrigger className="h-12 border-transparent bg-slate-50 focus:ring-0">
                     <div className="flex items-center gap-2 text-slate-600">
                       <MapPin className="h-4 w-4 text-primary" />
@@ -80,11 +93,13 @@ export function Hero() {
                   </SelectContent>
                 </Select>
               </div>
-              <Link href="/results" className="w-full sm:w-auto">
-                <Button size="lg" className="h-12 w-full px-8 bg-primary hover:bg-primary/90 text-white font-semibold rounded-xl">
-                  Compare
-                </Button>
-              </Link>
+              <Button 
+                size="lg" 
+                className="h-12 w-full sm:w-auto px-8 bg-primary hover:bg-primary/90 text-white font-semibold rounded-xl"
+                onClick={handleCompare}
+              >
+                Compare
+              </Button>
             </motion.div>
 
             <motion.div

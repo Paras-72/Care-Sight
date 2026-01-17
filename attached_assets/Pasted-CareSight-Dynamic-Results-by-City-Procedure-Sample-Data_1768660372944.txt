@@ -1,0 +1,164 @@
+CareSight – Dynamic Results by City & Procedure (Sample Data Only)
+
+I already have a landing page and a results page for CareSight.
+
+I want to fix the logic so that results change based on the selected city and procedure, using static sample data only (no backend, no APIs).
+
+🧠 Context
+
+Product: CareSight
+
+Pages involved:
+
+Landing page (search form)
+
+Results page (price comparison)
+
+This is a prototype for a business plan competition
+
+Use client-side JavaScript or React state only
+
+🎯 REQUIRED FUNCTIONAL BEHAVIOR
+1️⃣ Store user selection on landing page
+
+When user clicks Compare Prices:
+
+Read selected:
+
+city
+
+procedure
+
+If nothing is selected:
+
+Default to:
+
+city = Amravati
+
+procedure = MRI Brain (Without Contrast)
+
+Pass these values to the results page using:
+
+Query parameters (preferred), OR
+
+LocalStorage (acceptable)
+
+Example:
+
+/results?city=Amravati&procedure=MRI Brain
+
+2️⃣ Create sample data structure (IMPORTANT)
+
+Use a single sample data object like this:
+
+const sampleData = {
+  "Amravati": {
+    "MRI Brain": [
+      {
+        provider: "Diagnostic Center A",
+        price: "₹3,500 – ₹4,800",
+        rating: 4.4,
+        machine: "1.5T",
+        includes: "Report + CD"
+      },
+      {
+        provider: "Hospital B",
+        price: "₹8,000 – ₹12,000",
+        rating: 4.2,
+        machine: "3T",
+        includes: "Consultation required"
+      }
+    ]
+  },
+  "Nagpur": {
+    "MRI Brain": [
+      {
+        provider: "Diagnostic Center X",
+        price: "₹4,000 – ₹5,500",
+        rating: 4.5,
+        machine: "1.5T",
+        includes: "Report + CD"
+      }
+    ]
+  },
+  "Pune": {
+    "CT Scan": [
+      {
+        provider: "Diagnostic Center Y",
+        price: "₹2,500 – ₹3,800",
+        rating: 4.3,
+        includes: "Report included"
+      }
+    ]
+  }
+};
+
+
+Use realistic city-wise pricing.
+
+3️⃣ Results page logic
+
+On page load:
+
+Read city and procedure
+
+If data exists:
+
+Render matching provider cards
+
+If city exists but procedure doesn’t:
+
+Show MRI Brain for that city
+
+If neither exists:
+
+Show default:
+
+MRI Brain – Amravati
+
+Display small text:
+
+Showing default results
+
+4️⃣ Update page header dynamically
+
+Change header text dynamically to:
+
+{Procedure Name}
+📍 {City}, Maharashtra
+
+This must update correctly based on selection.
+
+5️⃣ Handle “no results” gracefully
+
+If a combination has no data, show:
+
+“We don’t have pricing data for this test in this city yet. Try another search.”
+
+And show Search Again button.
+
+This looks intentional, not broken.
+
+⚙️ Technical Rules
+
+No backend
+
+No database
+
+No API calls
+
+JavaScript / React state only
+
+Clean, commented code
+
+Simple logic over complexity
+
+❌ DO NOT DO
+
+Don’t hardcode Amravati everywhere
+
+Don’t auto-switch cities silently
+
+Don’t show empty cards
+
+Don’t fake loading spinners
