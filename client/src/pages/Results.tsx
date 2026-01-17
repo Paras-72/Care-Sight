@@ -62,7 +62,7 @@ export default function Results() {
             <div className="space-y-2">
               <Link href="/" className="inline-flex items-center gap-1.5 text-sm font-medium text-slate-500 hover:text-primary transition-colors mb-2 group">
                 <ArrowLeft className="w-4 h-4 group-hover:-translate-x-0.5 transition-transform" />
-                Back to search
+                Back to price search
               </Link>
               <div className="flex items-center gap-2 mb-1">
                 <Badge variant="secondary" className="bg-teal-50 text-teal-700 border-teal-100 font-medium">
@@ -75,7 +75,7 @@ export default function Results() {
                 <MapPin className="w-4 h-4 text-primary" />
                 📍 Amravati, Maharashtra
                 <span className="w-1 h-1 bg-slate-300 rounded-full mx-1"></span>
-                <span className="text-sm font-normal text-slate-500">Prices verified from recent hospital bills</span>
+                <span className="text-sm font-normal text-slate-500">Prices based on recent hospital bills</span>
               </div>
             </div>
             <div className="flex items-center gap-3">
@@ -222,6 +222,7 @@ export default function Results() {
                             <div className="text-left md:text-right">
                               <div className="text-slate-500 text-xs font-medium uppercase tracking-wider mb-1">Indicative Price</div>
                               <div className="text-2xl font-bold text-slate-900 tracking-tight">{provider.priceRange}</div>
+                              <div className="text-[10px] text-slate-400 mt-0.5 italic">Indicative price</div>
                             </div>
                             <Button className="w-full md:w-auto bg-primary hover:bg-primary/90">View Details</Button>
                           </div>
