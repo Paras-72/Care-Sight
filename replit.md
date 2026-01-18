@@ -1,8 +1,8 @@
-# CareSight - Healthcare Price Transparency Platform
+# CareCost - Healthcare Price Transparency Platform
 
 ## Overview
 
-CareSight is a healthcare price transparency web application designed to help patients compare verified medical costs across hospitals and diagnostic centers before treatment. The platform targets urban Indian patients, families, and working professionals, providing a trustworthy, clinical, and premium experience for a business plan competition demo.
+CareCost is a healthcare price transparency web application designed to help patients compare verified medical costs across hospitals and diagnostic centers before treatment. The platform targets urban Indian patients, families, and working professionals, providing a trustworthy, clinical, and premium experience for a business plan competition demo.
 
 The application is a landing page showcasing the product concept with sections for hero messaging, trust indicators, price comparison demos, how-it-works flow, contact form, and footer. The tagline is "Know the cost before the care."
 

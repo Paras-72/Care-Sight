@@ -29,7 +29,7 @@ export function TrustSection() {
     <section className="py-24 bg-white relative">
       <div className="container max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Why patients trust CareSight</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Why patients trust CareCost</h2>
           <p className="text-lg text-slate-600">We’re building India’s most transparent healthcare price database, designed to put patients back in control.</p>
         </div>
         

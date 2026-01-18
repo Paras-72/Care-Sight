@@ -27,7 +27,7 @@ export function HowItWorks() {
       <div className="container max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-16">
           <span className="text-primary font-medium tracking-wide text-sm uppercase">Simple Process</span>
-          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">How CareSight Works</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mt-2">How CareCost Works</h2>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">

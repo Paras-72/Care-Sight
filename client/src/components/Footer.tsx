@@ -9,7 +9,7 @@ export function Footer() {
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-4 text-white">
               <Activity className="h-6 w-6 text-primary" />
-              <span className="font-display font-bold text-xl tracking-tight">CareSight</span>
+              <span className="font-display font-bold text-xl tracking-tight">CareCost</span>
             </div>
             <p className="text-slate-400 max-w-md leading-relaxed">
               Bringing transparency to healthcare costs. We help patients make informed decisions by providing verified price comparisons across hospitals and diagnostic centers.
@@ -37,10 +37,10 @@ export function Footer() {
         
         <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
           <div className="flex flex-col gap-2">
-            <p>&copy; {new Date().getFullYear()} CareSight. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} CareCost. All rights reserved.</p>
             <div className="flex flex-col gap-1">
               <p className="text-xs text-slate-600 italic">
-                CareSight currently focuses on diagnostic tests and planned procedures in Maharashtra cities.
+                CareCost currently focuses on diagnostic tests and planned procedures in Maharashtra cities.
               </p>
               <p className="text-[10px] text-slate-700 font-medium">
                 Prices verified within the last 30 days.

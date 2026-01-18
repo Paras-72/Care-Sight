@@ -13,7 +13,7 @@ export function Navbar() {
           <div className="flex flex-col">
             <div className="flex items-center gap-1.5">
               <span className="font-display font-bold text-xl tracking-tight text-slate-900">
-                CareSight
+                CareCost
               </span>
               <span className="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-500 tracking-wider">BETA</span>
             </div>

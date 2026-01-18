@@ -13,7 +13,7 @@ export function ComparisonDemo() {
               See how much you could save with transparency.
             </h2>
             <p className="text-lg text-slate-600">
-              Healthcare costs vary significantly between providers for the exact same procedure. CareSight helps you identify these differences instantly.
+              Healthcare costs vary significantly between providers for the exact same procedure. CareCost helps you identify these differences instantly.
             </p>
             
             <div className="flex items-start gap-4 p-4 rounded-xl bg-teal-50 border border-teal-100 text-teal-900 mt-4">
