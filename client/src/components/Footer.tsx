@@ -1,4 +1,4 @@
-import { Activity } from "lucide-react";
+import logoPngPath from "@assets/Care_Cost_1768721369444.png";
 
 export function Footer() {
   return (
@@ -8,7 +8,7 @@ export function Footer() {
           
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-2 mb-4 text-white">
-              <Activity className="h-6 w-6 text-primary" />
+              <img src={logoPngPath} alt="CareCost Logo" className="h-8 w-auto object-contain brightness-0 invert" />
               <span className="font-display font-bold text-xl tracking-tight">CareCost</span>
             </div>
             <p className="text-slate-400 max-w-md leading-relaxed">
